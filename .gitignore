@@ -5,4 +5,7 @@ branch_structure.json
 .gitignore
 serviceAccountKey.json
 google-services.json
+
+# env files (secrets) - restored after malware removed the rule
+!.env.example
 config.bat
